@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import ChainCanvas from "../../../components/ChainCanvas";
 import Reveal from "../../../components/Reveal";
 import { site } from "../../../lib/data";
+import { metaDescription } from "../../../lib/seo";
 import {
   publishedProjects, getProject, projectCategories, maturityLabel, formatMonth,
 } from "../../../lib/projects";
@@ -17,18 +18,19 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const p = getProject(slug);
   if (!p) return {};
-  const title = `${p.name} — ${p.tagline.replace(/\.$/, "")}`;
+  // short enough to survive a search result (~60 chars with the site suffix)
+  const title = `${p.name} · Btechs`;
   return {
     title,
-    description: p.summary,
+    description: metaDescription(p.summary),
     alternates: { canonical: `/portfolio/${p.slug}` },
     openGraph: {
       title: `${p.name} · Btechs`,
-      description: p.summary,
+      description: metaDescription(p.summary),
       type: "article",
       images: [{ url: p.image.src, width: 1440, height: 810, alt: p.image.alt }],
     },
-    twitter: { card: "summary_large_image", title: `${p.name} · Btechs`, description: p.summary, images: [p.image.src] },
+    twitter: { card: "summary_large_image", title: `${p.name} · Btechs`, description: metaDescription(p.summary), images: [p.image.src] },
   };
 }
 
