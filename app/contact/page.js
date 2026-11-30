@@ -2,7 +2,11 @@ import ContactForm from "../../components/ContactForm";
 import ChainCanvas from "../../components/ChainCanvas";
 import { site } from "../../lib/data";
 
-export const metadata = { title: "Contact" };
+export const metadata = {
+  title: "Contact",
+  description: "Contact Pauloes Berhe, technical product manager and founder in New York — for product roles, research collaborations, and mission-driven builds.",
+  alternates: { canonical: "/contact" },
+};
 
 const channels = [
   { k: "email", v: site.email, href: `mailto:${site.email}` },
