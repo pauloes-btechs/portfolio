@@ -10,7 +10,7 @@ const totalProjects = publishedProjects().length;
 
 export const metadata = {
   title: "Portfolio",
-  description: `${countWord(totalProjects, { capitalize: true })} Btechs engineering projects — AI agents, Bitcoin infrastructure, and research platforms — plus ${countWord(siteCount)} properties across ${countWord(portfolio.groups.length)} arenas, from founder builds to the Bloomberg estates.`,
+  description: `${countWord(totalProjects, { capitalize: true })} Btechs engineering projects — AI agents, Bitcoin infrastructure, research platforms — plus ${countWord(siteCount)} digital properties built or owned.`,
   alternates: { canonical: "/portfolio" },
 };
 
