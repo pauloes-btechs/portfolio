@@ -9,6 +9,8 @@ import Terminal from "../components/Terminal";
 import { site, stats, roles, timeline, credentials, extraWork, portfolio, siteCount } from "../lib/data";
 import { featuredProjects, publishedProjects, countWord, maturityLabel } from "../lib/projects";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 function RoleCard({ r }) {
   return (
     <Link href={`/roles/${r.slug}`} className={`card ${r.kind}`}>
