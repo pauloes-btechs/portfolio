@@ -4,7 +4,8 @@ import StoryJourney from "../../components/StoryJourney";
 export const metadata = {
   title: "The Story",
   description:
-    "Twelve years, one arc — from nine years inside a university's infrastructure to Bloomberg scale to founding Bitcoin startups backed by Jack Dorsey's #startsmall and MIT's Digital Currency Initiative.",
+    "Twelve years, one arc: a university's infrastructure, Bloomberg scale, then Bitcoin startups backed by Jack Dorsey's #startsmall and MIT's DCI.",
+  alternates: { canonical: "/story" },
 };
 
 export default function StoryPage() {

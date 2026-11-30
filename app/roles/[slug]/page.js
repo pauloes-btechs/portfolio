@@ -8,6 +8,7 @@ import {
 } from "../../../components/Charts";
 import { roles, extraWork } from "../../../lib/data";
 import { publishedProjects, maturityLabel } from "../../../lib/projects";
+import { metaDescription } from "../../../lib/seo";
 
 const allRoles = [...roles, ...extraWork];
 
@@ -39,7 +40,8 @@ export async function generateMetadata({ params }) {
   if (!role) return {};
   return {
     title: `${role.title} · ${role.company}`,
-    description: role.card,
+    description: metaDescription(role.card),
+    alternates: { canonical: `/roles/${role.slug}` },
   };
 }
 
