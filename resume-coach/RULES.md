@@ -24,7 +24,7 @@ the score ranking, never the top. Ties break toward the bullet whose vocabulary 
   100+ Blockstream Jade wallets, two miners, four flagship student builds)
 - H8 fundraising + public speaking ($300K #startsmall raise; the recorded talk, which autolinks)
 - T1a DCI Global Research Map discovery seat (committee of PhD researchers and professors;
-  29 institutions / 25 researchers / 200% QoQ — a moving figure, re-confirm quarterly)
+  118 institutions / 134 researchers (live site, confirmed by Pauloes 2026-12-29) / 200% QoQ — a moving figure, re-confirm quarterly)
 - T1b stack (React and TypeScript, Supabase/PostgreSQL, Vercel, GitHub CI/CD)
 - Every Bloomberg and City University number: 20+/1,000+/1M+, 200+ features, six audits with the
   six frameworks, 17% YoY / 25% CTR, 2.5x YoY, $2.8M, $125K (half the spend), 80%, McKinsey audits.

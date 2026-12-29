@@ -29,7 +29,7 @@ experience:
   dates: Dec 2025 – Present
   context: New York charitable nonprofit building resilient, self-sovereign digital and financial infrastructure and delivering security- and privacy-focused, equitable AI/ML education.^[1](https://btechs.io)
   bullets:
-  - 'Technical Lead and Product Owner for the [DCI Global Research Map](https://dci-global-research-map.vercel.app/) (MIT DCI): lead its Global Mapping committee of PhD researchers and professors, running customer interviews that define product features, attestation processes, and requirements; the database spans 29 institutions and 25 researchers, growing 200% quarter over quarter.'
+  - 'Technical Lead and Product Owner for the [DCI Global Research Map](https://dci-global-research-map.vercel.app/) (MIT DCI): lead its Global Mapping committee of PhD researchers and professors, running customer interviews that define product features, attestation processes, and requirements; the database spans 118 institutions and 134 researchers, growing 200% quarter over quarter.'
   - Architect and operate the full production stack, React and TypeScript on Supabase/PostgreSQL, Vercel deployments, and [GitHub-based CI/CD](https://github.com/Btechs-org/DCI-Global-Research-Map), and teach applied AI/ML on Google Cloud, including BigQuery ML classification and forecasting models.
 - title: Co Founder & CEO
   company: Bitcoin Innovation Hub
